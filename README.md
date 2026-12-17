@@ -15,4 +15,4 @@ Python • Java • C++ • Linux • Git • Django • PostgreSQL
 - 🎮 GZMTS – Gaming Zone Management System
 
 ### Connect
-[LinkedIn] https://www.linkedin.com/in/zartabcheema/ 
+LinkedIn: https://www.linkedin.com/in/zartabcheema/ 
