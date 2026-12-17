@@ -15,8 +15,7 @@ Python • Java • C++ • Linux • Git • Django • PostgreSQL
 </p>
 
 ### Featured Projects
-- 🔐 [SENTINEL](https://github.com/Zartab-Abdullah/SENTINEL) – SSH Brute-Force Detection Tool
-- 🎮 GZMTS – Gaming Zone Management System
+- [SENTINEL](https://github.com/Zartab-Abdullah/SENTINEL) – SSH Brute-Force Detection Tool
 - [FILE INTEGRITY CHECKER](https://github.com/Zartab-Abdullah/FILE-INTEGRITY-MONITOR) - A Python-based File Integrity Monitoring tool that detects unauthorized file changes using SHA-256 hashing.
 
 ### Connect
