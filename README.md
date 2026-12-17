@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hey, I'm Zartab! 👋
 
-<!--
-**Zartab-Abdullah/Zartab-Abdullah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BS Computer Science Student | Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in cybersecurity, software development, and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently exploring cybersecurity fundamentals, learning how to investigate security alerts, analyze logs, and understand how systems can be protected.
+
+### 🚀 What I'm Working On
+
+- 🔐 Learning Cybersecurity & SOC Analysis
+- 🐍 Building Python-based security tools
+- 💻 Strengthening my programming fundamentals
+- 🛠️ Working on practical software development projects
+
+### 🧰 Tech Stack
+
+**Languages**
+
+Python • Java • C++
+
+**Tools & Technologies**
+
+Git • GitHub • Linux • Django • PostgreSQL
+
+**Cybersecurity**
+
+Networking Fundamentals • Log Analysis • Threat Detection • Linux
+
+### 📌 Featured Projects
+
+- **SENTINEL** – Python-based SSH brute-force detection and security monitoring tool.
+- **GZMTS** – Gaming Zone Management & Tracking System built with Django and PostgreSQL.
+
+### 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/zartabcheema/
+
+
+---
+
+⭐ Always learning. Always building.
