@@ -10,6 +10,10 @@
 ### Tech Stack
 Python • Java • C++ • Linux • Git • Django • PostgreSQL
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,linux,git,github,django,postgres" />
+</p>
+
 ### Featured Projects
 - 🔐 [SENTINEL](https://github.com/Zartab-Abdullah/SENTINEL) – SSH Brute-Force Detection Tool
 - 🎮 GZMTS – Gaming Zone Management System
